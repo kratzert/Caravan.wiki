@@ -13,16 +13,18 @@ As part of the first notebook, you will need to upload to Earth Engine an "Asset
 
 If this is your first time using Earth Engine, you will need to sign up. Click on your Google account, then submit an application to use Google Earth Engine. After submitting your application, try to use the [Earth Engine Code Editor](https://code.earthengine.google.com/) again - although the approval might take time, it will usually allow you to use Earth Engine immediately.
 
-< two images showing the process >
+![](https://github.com/kratzert/Caravan/blob/main/assets/need_to_register_to_ee.png)
+![](https://github.com/kratzert/Caravan/blob/main/assets/sign_up_to_ee.png)
 
 On the Earth Engine page, to upload your shapefile as an asset, click on Assets, then on Create home folder.
 
-< 3 image: Assets, create folder, ee_username >
+![](https://github.com/kratzert/Caravan/blob/main/assets/assets_button.png)
+![](https://github.com/kratzert/Caravan/blob/main/assets/create_home_folder.png)
+![](https://github.com/kratzert/Caravan/blob/main/assets/ee_username.png)
 
 After your folder is created, click on New --> Shape files. Pick a name for the asset (you will later need to copy to it to the Jupyter notebook) and upload the .shp, .dbf and .shx files. The asset might take a few minutes to upload - you can track the progress as shown in the second image under the "Tasks" menu on the top left of your screen:
 
-< New and Tasks >
-
+![](https://github.com/kratzert/Caravan/blob/main/assets/new_and_task.png)
 
 ## Colab/Drive authentication
 
