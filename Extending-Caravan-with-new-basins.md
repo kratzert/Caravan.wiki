@@ -37,10 +37,26 @@ After your folder is created, click on New --> Shape files. Pick a name for the 
 ![](https://github.com/kratzert/Caravan/blob/main/assets/new_and_task.png)
 
 ## Colab/Drive authentication
+As part of the first notebook, you will need to allow writing access to Google Drive on your account. This process starts by running the following cell in the notebook:
 
-# Notebook 2
-## Connection between first and second notebook (download all of the data to a directory etc.)
-Is this already covered well enough in the High level.
+![](https://github.com/kratzert/Caravan/blob/main/assets/drive_auth_cell.png)
 
+During this phase you will need to accept and authorize the access at all steps. Click on the link that appears in the output of the cell. In the page that is opened, you will need to choose a cloud project:
 
-https://gist.github.com/TT--/14260aef6c0e31fca5b37e7cb3c53020
+![](https://github.com/kratzert/Caravan/blob/main/assets/new_cloud_project.png)
+
+Continue with creating a new cloud project:
+
+![](https://github.com/kratzert/Caravan/blob/main/assets/new_cloud_project_continue.png)
+
+Make sure to click continue and not "Back to safety":
+
+![](https://github.com/kratzert/Caravan/blob/main/assets/continue_not_safety.png)
+
+Give the notebook the necessary permissions:
+
+![](https://github.com/kratzert/Caravan/blob/main/assets/notebook_client_permissions.png)
+
+Copy the resulting Token into the Jupyter notebook, and continue running to the next code cells.
+![](https://github.com/kratzert/Caravan/blob/main/assets/auth_code_success.png)
+
