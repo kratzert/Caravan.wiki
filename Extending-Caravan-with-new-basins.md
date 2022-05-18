@@ -1,7 +1,7 @@
 ## Introduction
 This wiki page will guide you through the process of extending Caravan to new basins. After this succeeds, you will have generated files in the same format as Caravan for basins of your choice, including ERA5-Land timeseries and basin attributes.
 
-You will need to run the code in two Jupyter notebooks <<add links?>>. The notebooks include more explanations and have all necessary information and instructions - please use this Wiki page as a complementary resource.
+You will need to run the code in two Jupyter notebooks ([Caravan_part1_Earth_Engine.ipynb](https://github.com/kratzert/Caravan/blob/main/code/Caravan_part1_Earth_Engine.ipynb), [Caravan_part2_local_postprocessing.ipynb](https://github.com/kratzert/Caravan/blob/main/code/Caravan_part2_local_postprocessing.ipynb). The notebooks include more explanations and have all necessary information and instructions - please use this Wiki page as a complementary resource.
 
 ## Process Overview
 * The first notebook uses Google Earth Engine to process ERA5-Land images and HydroAtlas characteristics for the basins of your choice into an intermediate format.
