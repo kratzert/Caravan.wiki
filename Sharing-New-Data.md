@@ -3,7 +3,7 @@
 Caravan is a community project. It depends on the contributions from people around the world who share data.
 If _you_ have data for one of the white spots on our map, this document is for you. It describes how to share data in a way that it is usable with the rest of Caravan.
 
-![map of Caravan basins](map.png)
+![map of Caravan basins](https://github.com/kratzert/Caravan/blob/main/assets/worldmap.png)
 
 ## Overview
 
