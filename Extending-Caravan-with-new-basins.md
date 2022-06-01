@@ -9,7 +9,7 @@ You will need to run the code in two Jupyter notebooks ([Caravan_part1_Earth_Eng
 * The second notebook locally processes the intermediate files into the final format of files, similar to the ones provided in the Caravan dataset.
 
 ## Uploading an Asset to Earth Engine
-As part of the first notebook, you will need to upload to Earth Engine an "Asset", which is a shapefile including your basin polygons (see more about the format in the notebook itself). To upload an asset, you need to go to the [Earth Engine Code Editor](https://code.earthengine.google.com/).
+As part of the first notebook, you will need to upload to Earth Engine an "Asset", which is a shapefile including your basin polygons. This shapefile has to include one field with a unique basin id per polygon. Make sure that the name of this field is different to any HydroATLAS field. For example, you can use `gauge_id` or `basin_id` but _not_ `HYBAS_ID` or `PFAF_ID`, which are both field names in HydroATLAS. For more details about the format, check the notebook itself. To upload an asset, you need to go to the [Earth Engine Code Editor](https://code.earthengine.google.com/).
 
 If this is your first time using Earth Engine, you will need to sign up. Click on your Google account, and you might see the following page: 
 ![](https://github.com/kratzert/Caravan/blob/main/assets/need_to_register_to_ee.png)
