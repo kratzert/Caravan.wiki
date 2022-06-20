@@ -14,7 +14,7 @@ To make your data a part of Caravan, the following two things are required:
    3. A Shapefile of catchments
 2. License information. Your data must be shared with a permissive license. We recommend you use CC-BY-4.0, but other licenses may be compatible, too.
 
-This guide assumes that you have followed the [tutorial on how to extend Caravan](TODO) and successfully run the two notebooks that download and locally post-process data from Google Earth Engine.
+This guide assumes that you have followed the [tutorial on how to extend Caravan](https://github.com/kratzert/Caravan/wiki/Extending-Caravan-with-new-basins) and successfully run the two notebooks that download and locally post-process data from Google Earth Engine.
 The following sections will explain what to do when you have collected all data and are ready to share it with the community.
 
 ## Preparing the Data
