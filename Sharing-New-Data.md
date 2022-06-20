@@ -59,7 +59,7 @@ Zenodo is a free service where you can upload your data and get a DOI for it.
 ## Telling People About the Data
 
 Once your data is published on Zenodo, head over to the [issues section](https://github.com/kratzert/Caravan/issues) of the Caravan GitHub page and create a new entry, using the "Data Contribution" template that's provided there.
-There, you will need to fill in some information on the dataset. Once all information is complete, a Caravan maintainer will post the information about your contribution in the [New Data discussion thread](TODO).
+There, you will need to fill in some information on the dataset. Once all information is complete, a Caravan maintainer will post the information about your contribution in the [New Data discussion thread](https://github.com/kratzert/Caravan/discussions/10).
 
 
 **That's it! Congratulations and a big thank you for sharing your data!**
